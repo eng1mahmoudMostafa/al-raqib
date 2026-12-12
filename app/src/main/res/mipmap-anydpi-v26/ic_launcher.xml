@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/raqib_navy" />
+    <foreground android:drawable="@drawable/shield_fg" />
+    <monochrome android:drawable="@drawable/shield_mono" />
+</adaptive-icon>

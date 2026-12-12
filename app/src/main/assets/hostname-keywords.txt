@@ -1,0 +1,14 @@
+# substring = anywhere in a DNS label. token = a whole dot/hyphen/numeric-delimited token.
+substring porn
+substring xnxx
+substring xvideos
+substring hentai
+substring xhamster
+substring redtube
+substring youporn
+substring cam4
+substring chaturbate
+substring adultcam
+substring sextube
+token xxx
+token sex

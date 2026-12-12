@@ -1,0 +1,30 @@
+# Gradle, Android Studio and machine-specific paths
+.gradle/
+.kotlin/
+.idea/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+local.properties
+*.iml
+
+# Artifacts and signing material
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+store-pass
+.env
+.env.*
+
+# Editor / operating system
+.DS_Store
+Thumbs.db
+*.swp

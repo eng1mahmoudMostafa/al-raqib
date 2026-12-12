@@ -1,0 +1,10 @@
+262,008 distinct domains from the pinned adult lists below, excluding malformed records and localhost names. One reserved .example test fixture is added.
+
+Sinfonietta via StevenBlack (MIT):
+https://raw.githubusercontent.com/StevenBlack/hosts/eb148e08206b672f572f5c3f5c1ea014e2987707/extensions/porn/sinfonietta/hosts
+ShadowWhisperer Adult (Unlicense):
+https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/3bfcbd4c573f3f1703b296d1ccb3b321cb23d0bf/Lists/Adult
+The original scope/classification of each source applies.
+
+hostsVN Adult section (MIT), aggregated in the pinned StevenBlack porn-only distribution:
+https://raw.githubusercontent.com/StevenBlack/hosts/eb148e08206b672f572f5c3f5c1ea014e2987707/alternates/porn-only/hosts
